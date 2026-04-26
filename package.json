@@ -1,0 +1,24 @@
+{
+  "name": "rubik-3d-game",
+  "version": "1.0.0",
+  "description": "A playable 3D Rubik cube browser game.",
+  "main": "index.js",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "tsc && vite build",
+    "preview": "vite preview --host 127.0.0.1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "@types/three": "^0.184.0",
+    "three": "^0.184.0",
+    "typescript": "^6.0.3",
+    "vite": "^8.0.10"
+  },
+  "devDependencies": {
+    "playwright": "^1.59.1"
+  }
+}

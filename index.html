@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>3D 扭魔方</title>
+  </head>
+  <body>
+    <div id="app">
+      <canvas id="game"></canvas>
+
+      <section class="hud hud-left" aria-label="game status">
+        <div class="brand">
+          <span class="brand-mark"></span>
+          <div>
+            <h1>3D 扭魔方</h1>
+            <p id="status">选择一个面块开始转动</p>
+          </div>
+        </div>
+        <div class="stats">
+          <span><b id="moveCount">0</b> 步</span>
+          <span id="timer">00:00</span>
+        </div>
+      </section>
+
+      <section class="hud hud-right" aria-label="move controls">
+        <div class="move-grid" id="moveGrid"></div>
+        <div class="actions">
+          <button id="scrambleBtn" type="button">打乱</button>
+          <button id="undoBtn" type="button">撤销</button>
+          <button id="resetBtn" type="button">重置</button>
+        </div>
+      </section>
+
+      <div class="hint" id="hint">拖拽空白处旋转视角，按住色块拖动可直接扭层</div>
+      <div class="win" id="winMessage" hidden>
+        <strong>复原完成</strong>
+        <span>漂亮，这一局魔方已经回到六面纯色。</span>
+      </div>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

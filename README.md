@@ -1,5 +1,7 @@
 # 3D 扭魔方
 
+[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/Q0V82CLC7G)
+
 一个基于 Vite、TypeScript 和 Three.js 的浏览器 3D 魔方小游戏。
 
 ## 运行
